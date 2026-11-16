@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-09T13:36:16.114147Z",
-  "event_count": 34,
+  "generated_at": "2026-11-16T13:20:55.997829Z",
+  "event_count": 33,
   "sources": [
     {
       "name": "Global Investigations Review",
@@ -321,28 +321,6 @@
       "url": "https://www.lcia.org/lcia-events/events_schedule.aspx",
       "flags": [],
       "summary": "Interactive symposium during New York Arbitration Week, following the traditional LCIA Tylney-style format."
-    },
-    {
-      "id": "EVT-069F54B41E",
-      "title": "Littleton Chambers Sports Conference",
-      "organiser": "Littleton Chambers",
-      "start": "2026-11-05",
-      "end": "2026-11-05",
-      "city": "Manchester",
-      "country": "UK",
-      "region": "UK",
-      "format": "In-person",
-      "topics": [
-        "Disputes",
-        "Sports Arbitration",
-        "Sports Integrity"
-      ],
-      "audience": "Mixed",
-      "cost": "Paid",
-      "costDisplay": "£439.49",
-      "url": "https://littletonchambers.com/event/sports-law-conference-2026/",
-      "flags": [],
-      "summary": "Through keynote addresses and panel discussions, delegates will hear from leading voices across the sports industry and gain practical insights into the challenges and opportunities facing clubs, governing bodies, athletes, agents and advisers."
     },
     {
       "id": "EVT-587E75B579",
