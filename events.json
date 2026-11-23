@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-16T13:20:55.997829Z",
-  "event_count": 33,
+  "generated_at": "2026-11-23T15:40:27.667995Z",
+  "event_count": 30,
   "sources": [
     {
       "name": "Global Investigations Review",
@@ -321,77 +321,6 @@
       "url": "https://www.lcia.org/lcia-events/events_schedule.aspx",
       "flags": [],
       "summary": "Interactive symposium during New York Arbitration Week, following the traditional LCIA Tylney-style format."
-    },
-    {
-      "id": "EVT-587E75B579",
-      "title": "Women in International Trade & Sanctions",
-      "organiser": "Unknown",
-      "start": "2026-11-11",
-      "end": "2026-11-11",
-      "city": "London",
-      "country": "UK",
-      "region": "UK",
-      "format": "In-person",
-      "topics": [
-        "Sanctions",
-        "Export Controls",
-        "Financial Crime",
-        "Networking"
-      ],
-      "audience": "Mixed",
-      "cost": "Paid",
-      "costDisplay": "Save 10% with code: D10-999-GLG27",
-      "url": "https://www.cdr-news.com/conferences/women-in-international-trade-sanctions",
-      "flags": [],
-      "summary": "Conference for women professionals in international trade law and sanctions compliance, covering regulatory developments and enforcement trends."
-    },
-    {
-      "id": "EVT-52F1F326DE",
-      "title": "47th Global Year-End Review of Import/Export and Trade Compliance Conference",
-      "organiser": "Baker McKenzie",
-      "start": "2026-11-12",
-      "end": "2026-11-12",
-      "city": "Mountain View",
-      "country": "United States",
-      "region": "North America",
-      "format": "In-person",
-      "topics": [
-        "Export Controls",
-        "Compliance"
-      ],
-      "audience": "Mixed",
-      "cost": "Paid",
-      "costDisplay": "Registration TBC",
-      "url": "https://www.bakermckenzie.com/en/insight/events/baker-mckenzie-global-trade-webinars-and-events",
-      "flags": [
-        "Flagship"
-      ],
-      "summary": "Long-running flagship annual conference reviewing global import/export and trade compliance developments. In-person half-day session covering year-end regulatory updates and compliance trends."
-    },
-    {
-      "id": "EVT-FFBD84AD1A",
-      "title": "16th London Forum on Global Economic Sanctions",
-      "organiser": "Unknown",
-      "start": "2026-11-12",
-      "end": "2026-11-13",
-      "city": "London",
-      "country": "UK",
-      "region": "UK",
-      "format": "In-person",
-      "topics": [
-        "Sanctions",
-        "Financial Crime",
-        "Compliance",
-        "Enforcement"
-      ],
-      "audience": "Mixed",
-      "cost": "Paid",
-      "costDisplay": "Save 10% with code: D10-999-GLG27",
-      "url": "https://www.cdr-news.com/conferences/16th-london-forum-on-global-economic-sanctions",
-      "flags": [
-        "Flagship"
-      ],
-      "summary": "Sixteenth annual forum examining global economic sanctions regimes, compliance challenges, enforcement trends, and geopolitical developments affecting sanctions policy."
     },
     {
       "id": "EVT-594C22BEC1",
