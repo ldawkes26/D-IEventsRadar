@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-23T15:40:27.667995Z",
-  "event_count": 30,
+  "generated_at": "2026-11-30T16:33:15.587570Z",
+  "event_count": 27,
   "sources": [
     {
       "name": "Global Investigations Review",
@@ -321,73 +321,6 @@
       "url": "https://www.lcia.org/lcia-events/events_schedule.aspx",
       "flags": [],
       "summary": "Interactive symposium during New York Arbitration Week, following the traditional LCIA Tylney-style format."
-    },
-    {
-      "id": "EVT-594C22BEC1",
-      "title": "London Fraud Forum 2026 Annual Conference",
-      "organiser": "London Fraud Forum",
-      "start": "2026-11-16",
-      "end": "2026-11-16",
-      "city": "London",
-      "country": "United Kingdom",
-      "region": "UK",
-      "format": "In-person",
-      "topics": [
-        "Fraud",
-        "Networking"
-      ],
-      "audience": "Mixed",
-      "cost": "Paid",
-      "costDisplay": "£175 + VAT",
-      "url": "https://www.londonfraudforum.co.uk/event-bookings/london-fraud-forum-2023-annual-conference-7n75s-bmjr6",
-      "flags": [
-        "Flagship"
-      ],
-      "summary": "20th annual conference for counter fraud professionals across all sectors and industries, with keynote speakers and panel discussions. Attendance includes 12-month LFF membership and 6 hours of CPD."
-    },
-    {
-      "id": "EVT-E67C0E37D4",
-      "title": "47th Global Year-End Review of Import/Export and Trade Compliance Conference",
-      "organiser": "Baker McKenzie",
-      "start": "2026-11-17",
-      "end": "2026-11-19",
-      "city": "Virtual",
-      "country": "",
-      "region": "Global",
-      "format": "Virtual",
-      "topics": [
-        "Export Controls",
-        "Compliance"
-      ],
-      "audience": "Mixed",
-      "cost": "Paid",
-      "costDisplay": "Registration TBC",
-      "url": "https://www.bakermckenzie.com/en/insight/events/baker-mckenzie-global-trade-webinars-and-events",
-      "flags": [
-        "Flagship"
-      ],
-      "summary": "Virtual three-day flagship conference with multiple daily sessions reviewing global import/export and trade compliance developments at year-end across time zones."
-    },
-    {
-      "id": "EVT-2E1ED476C1",
-      "title": "University of Texas at Austin School of Law's 45th Annual Jay L. Westbrook Bankruptcy Conference",
-      "organiser": "University of Texas at Austin School of Law",
-      "start": "2026-11-19",
-      "end": "2026-11-20",
-      "city": "Austin",
-      "country": "United States",
-      "region": "North America",
-      "format": "In-person",
-      "topics": [
-        "Contentious Insolvency",
-        "Disputes"
-      ],
-      "audience": "Mixed",
-      "cost": "Paid",
-      "costDisplay": "",
-      "url": "https://www.kirkland.com/events/speaking-engagement/2026/11/university-of-texas-at-austin-school-of-law-annual-jay-l-westbrook-bankruptcy-conference",
-      "flags": [],
-      "summary": "The 45th Annual Jay L. Westbrook Bankruptcy Conference at UT Austin School of Law examines contentious insolvency issues, bankruptcy litigation, and developments in restructuring law."
     },
     {
       "id": "EVT-7AA3A78CB7",
